@@ -70,6 +70,7 @@ export const HomeScreen: React.FC<HomeScreenProps> = ({
           </Button>
         </Surface>
         
+        {/* 
         <Surface style={styles.secondaryActionCard} elevation={0}>
           <Button
             mode="outlined"
@@ -85,6 +86,7 @@ export const HomeScreen: React.FC<HomeScreenProps> = ({
             {isProcessingImage ? 'Processing...' : 'Upload Image'}
           </Button>
         </Surface>
+        */}
       </View>
 
       {/* Features Section - Now in Modal */}
